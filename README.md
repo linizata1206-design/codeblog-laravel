@@ -82,8 +82,8 @@ Aplikasi ini dibangun untuk melatih penguasaan konsep inti Laravel, meliputi:
 
 ### 1. Clone repositori
 ```bash
-git clone [LINK_REPOSITORI_GITHUB_KAMU]
-cd codeblog
+git clone https://github.com/linizata1206-design/codeblog-laravel.git
+cd codeblog-laravel
 ```
 
 ### 2. Install dependency PHP
@@ -156,7 +156,7 @@ Untuk mencoba fitur dashboard, CRUD artikel, dan CRUD kategori tanpa perlu menda
 
 | Email | Password |
 |---|---|
-| `[zata@example.com]` | `[password]` |
+| `zata@example.com` | `password` |
 
 > Atau silakan mendaftar akun baru sendiri melalui halaman **Daftar** — tidak ada batasan jumlah pengguna.
 
@@ -167,8 +167,7 @@ Untuk mencoba fitur dashboard, CRUD artikel, dan CRUD kategori tanpa perlu menda
 - Halaman **Beranda** dan **detail artikel** dapat diakses tanpa login sesuai ketentuan project.
 - Halaman **Dashboard**, **Manajemen Artikel**, dan **Manajemen Kategori** memerlukan login (dilindungi middleware `auth`).
 - Komentar pada artikel dapat ditambahkan oleh siapa saja tanpa perlu login.
-- Sumber starter template/referensi tutorial yang digunakan: **[cantumkan di sini jika ada, misalnya nama tutorial YouTube/artikel yang jadi referensi. Kosongkan/hapus baris ini jika seluruhnya dikerjakan mandiri]**
-
+- Sumber starter template/referensi tutorial yang digunakan: -
 ---
 
 ## 👨‍🏫 Informasi Mata Kuliah
